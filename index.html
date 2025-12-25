@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Un detalle para ti ✨</title>
+
+<style>
+body{
+  background: linear-gradient(135deg, #fce4ec, #f7e7c4);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  text-align: center;
+  padding: 40px;
+}
+
+.card{
+  background: white;
+  border-radius: 25px;
+  padding: 35px;
+  max-width: 800px;
+  margin: auto;
+  box-shadow: 0 25px 45px rgba(0,0,0,0.2);
+}
+
+h1{
+  color: #6a1b4d;
+}
+
+img{
+  width: 100%;
+  max-width: 520px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+img:hover{
+  transform: scale(1.05);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+}
+
+.mensaje{
+  display: none;
+  margin-top: 30px;
+  font-size: 18px;
+  line-height: 1.8;
+  color: #4a2c2a;
+  animation: aparecer 1.2s ease;
+}
+
+@keyframes aparecer{
+  from{opacity:0; transform: translateY(25px);}
+  to{opacity:1; transform: translateY(0);}
+}
+
+.decor{
+  font-size: 30px;
+  margin: 20px 0;
+}
+
+.footer{
+  margin-top: 25px;
+  font-style: italic;
+  color: #7b4b3a;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>Un pequeño detalle para ti 🎄</h1>
+  <p>(Toca la imagen 🍫📚)</p>
+
+  <!-- IMAGEN -->
+  <img src="https://freshflowersorlando.com/cdn/shop/files/gifts-candy-basket-aa-fresh-flowers-orlando.jpg?v=1688766231"
+       alt="Canasta de chocolates"
+       onclick="mostrarMensaje()">
+
+  <!-- MENSAJE OCULTO -->
+  <div class="mensaje" id="mensaje">
+
+    <div class="decor">🍫📖✨</div>
+
+    <p>
+      cuando Te conocí en el colegio siendo sincero al principio me parecías
+      enojona y muy estricta De esas personas que no dudaban en anotar en
+      el leccionario si sus compañeros no hacían caso Pero con el tiempo
+      entendí que esa firmeza escondía algo muy especial.
+    </p>
+
+    <p>
+      Detrás de esa seriedad había una persona responsable justa y con un
+      carácter fuerte que imponía respeto Alguien que sabía lo que quería
+      y que no tenía miedo de poner orden cuando era necesario Y eso
+      aunque no todos lo noten es una cualidad muy valiosa
+    </p>
+
+    <p>
+      Espero que esta Navidad disfrutes de un buen chocolate dejando que
+      su dulzura contraste con tu carácter firme y perdiéndote entre las
+      páginas de un libro de romance, donde las historias hablan de amor
+      emociones profundas y finales que hacen suspirar
+    </p>
+
+    <p>
+      Porque así eres tú: una mezcla perfecta entre disciplina y ternura
+      entre fuerza y sensibilidad Alguien que no pasa desapercibida y que
+      sin darse cuenta deja huella en las personas que la conocen
+    </p>
+
+    <p>
+      Este mensaje es solo una forma bonita de decir que tu manera de ser
+      incluso esa seriedad que muchos ven primero, es parte de lo que te
+      hace única y especial  
+      Espero que te vaya muy bien en el trabajo, ¡ánimo!
+    </p>
+
+    <div class="decor">✨🍫📖✨</div>
+
+    <div class="footer">
+      Con aprecio tu amigo antony 
+    </div>
+  </div>
+</div>
+
+<script>
+function mostrarMensaje(){
+  document.getElementById("mensaje").style.display = "block";
+}
+</script>
+
+</body>
+</html>
